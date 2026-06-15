@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="DecodeLabs – Full Stack Development internship portfolio project. Responsive frontend interface built with HTML5, CSS3, and JavaScript." />
+    <title>DecodeLabs | Build the Future</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Open+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+    <!-- ======================== HEADER / NAV ======================== -->
+    <header class="site-header" role="banner">
+      <nav class="nav-container" aria-label="Primary navigation">
+        <a href="#hero" class="nav-logo" aria-label="DecodeLabs home">
+          <span class="logo-mark" aria-hidden="true">DL</span>
+          <span class="logo-text">DecodeLabs</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+
+        <ul class="nav-menu" id="nav-menu" role="list">
+          <li><a href="#hero" class="nav-link">Home</a></li>
+          <li><a href="#features" class="nav-link">Features</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+          <li><a href="#contact" class="nav-cta">Get Started</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ======================== HERO ======================== -->
+      <section id="hero" class="hero-section" aria-labelledby="hero-heading">
+        <div class="hero-content">
+          <span class="hero-eyebrow">Full Stack Development · Batch 2026</span>
+          <h1 id="hero-heading" class="hero-heading">
+            Build the<br />
+            <span class="hero-accent">Future</span>
+          </h1>
+          <p class="hero-subtext">
+            A strategic execution framework for mastering responsive frontend architecture. No frameworks — pure HTML, CSS, and JavaScript.
+          </p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary">Explore the Pillars</a>
+            <a href="#about" class="btn btn-ghost">Learn More</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="blueprint-card">
+            <div class="bp-label">Nav Container <span>60px</span></div>
+            <div class="bp-hero-block">Hero Section <span>360px</span></div>
+            <div class="bp-grid">
+              <div class="bp-sidebar">Side Panel</div>
+              <div class="bp-main">Main Content Grid</div>
+            </div>
+            <div class="bp-footer">Footer Container</div>
+          </div>
+        </div>
+        <div class="hero-scroll-hint" aria-hidden="true">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- ======================== FEATURES ======================== -->
+      <section id="features" class="features-section" aria-labelledby="features-heading">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-eyebrow">The Toolkit</span>
+            <h2 id="features-heading" class="section-heading">Your Raw Materials</h2>
+            <p class="section-subtext">Three technologies. One mandate: master the fundamentals before reaching for a framework.</p>
+          </div>
+
+          <div class="features-grid">
+            <article class="feature-card" aria-labelledby="feat-1">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="2" y="4" width="28" height="24" rx="3" stroke="currentColor" stroke-width="2"/>
+                  <path d="M8 10L12 14L8 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M14 18h6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 id="feat-1" class="feature-title">HTML5<br /><span>The Infrastructure</span></h3>
+              <p class="feature-desc">Semantic landmarks and structural meaning. Not just divs — the right element for the right job. The bedrock of accessibility and SEO.</p>
+              <ul class="feature-tags" aria-label="HTML5 concepts">
+                <li>Semantic Elements</li>
+                <li>Landmark Roles</li>
+                <li>ARIA</li>
+              </ul>
+            </article>
+
+            <article class="feature-card feature-card--accent" aria-labelledby="feat-2">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <circle cx="16" cy="16" r="12" stroke="currentColor" stroke-width="2"/>
+                  <path d="M10 16h12M16 10v12" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                </svg>
+              </div>
+              <h3 id="feat-2" class="feature-title">CSS3<br /><span>The Skin</span></h3>
+              <p class="feature-desc">Responsive styling using Grid, Flexbox, and Container Queries. Mobile-first media queries. Fluid typography with clamp().</p>
+              <ul class="feature-tags" aria-label="CSS3 concepts">
+                <li>CSS Grid</li>
+                <li>Flexbox</li>
+                <li>clamp()</li>
+              </ul>
+            </article>
+
+            <article class="feature-card" aria-labelledby="feat-3">
+              <div class="feature-icon" aria-hidden="true">
+                <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <path d="M6 8l8 8-8 8M16 24h10" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </div>
+              <h3 id="feat-3" class="feature-title">JavaScript<br /><span>The Logic</span></h3>
+              <p class="feature-desc">Basic state management and interactive functionality. DOM manipulation, event listeners, and smooth user experiences without a library.</p>
+              <ul class="feature-tags" aria-label="JavaScript concepts">
+                <li>DOM API</li>
+                <li>Events</li>
+                <li>State</li>
+              </ul>
+            </article>
+          </div>
+
+          <!-- Mandate banner -->
+          <div class="mandate-banner" role="note">
+            <span class="mandate-icon" aria-hidden="true">⚙</span>
+            <strong>The Mandate:</strong> No Frameworks. Master the fundamentals first.
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== ROADMAP ======================== -->
+      <section id="roadmap" class="roadmap-section" aria-labelledby="roadmap-heading">
+        <div class="section-container">
+          <div class="section-header section-header--light">
+            <span class="section-eyebrow section-eyebrow--light">Execution Plan</span>
+            <h2 id="roadmap-heading" class="section-heading section-heading--light">The Roadmap</h2>
+          </div>
+          <ol class="roadmap-list" aria-label="6-step execution roadmap">
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">1</div>
+              <div class="step-content">
+                <h3 class="step-title">Discovery</h3>
+                <p class="step-desc">Define "How Might We" — empathy mapping and problem framing.</p>
+              </div>
+            </li>
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">2</div>
+              <div class="step-content">
+                <h3 class="step-title">Wireframe</h3>
+                <p class="step-desc">Grayscale, mobile-first sketches using Visily, Balsamiq, or pen & paper.</p>
+              </div>
+            </li>
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">3</div>
+              <div class="step-content">
+                <h3 class="step-title">Semantics</h3>
+                <p class="step-desc">HTML landmark elements — the skeleton before any style is applied.</p>
+              </div>
+            </li>
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">4</div>
+              <div class="step-content">
+                <h3 class="step-title">Style</h3>
+                <p class="step-desc">CSS Grid, Flexbox, and the 2025 warm palette brought to life.</p>
+              </div>
+            </li>
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">5</div>
+              <div class="step-content">
+                <h3 class="step-title">Logic</h3>
+                <p class="step-desc">State management and interactivity with vanilla JavaScript.</p>
+              </div>
+            </li>
+            <li class="roadmap-step">
+              <div class="step-number" aria-hidden="true">6</div>
+              <div class="step-content">
+                <h3 class="step-title">Audit</h3>
+                <p class="step-desc">LCP / CLS performance metrics and WCAG accessibility review.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ======================== ABOUT ======================== -->
+      <section id="about" class="about-section" aria-labelledby="about-heading">
+        <div class="section-container about-grid">
+          <div class="about-text">
+            <span class="section-eyebrow">The Vision</span>
+            <h2 id="about-heading" class="section-heading">Architecting for<br />the Mobile Web</h2>
+            <p class="about-body">
+              The web is a dynamic, inclusive information system. Every interface you ship either opens doors or closes them. Project 1 trains you to think mobile-first — not as a constraint, but as a philosophy.
+            </p>
+            <ul class="about-standards" aria-label="Design standards">
+              <li>
+                <span class="std-icon" aria-hidden="true">⚙</span>
+                <div>
+                  <strong>Semantic Integrity</strong>
+                  <p>Code for AI and Accessibility — your HTML is a table of contents for screen readers and crawlers.</p>
+                </div>
+              </li>
+              <li>
+                <span class="std-icon" aria-hidden="true">✦</span>
+                <div>
+                  <strong>2025 UI/UX Compliance</strong>
+                  <p>Warm, grounded aesthetics that shift away from sterile tech towards human connection.</p>
+                </div>
+              </li>
+              <li>
+                <span class="std-icon" aria-hidden="true">◎</span>
+                <div>
+                  <strong>Universal Access</strong>
+                  <p>Strict WCAG adherence so every user — regardless of ability or device — gets the full experience.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about-visual" aria-hidden="true">
+            <div class="palette-display">
+              <div class="palette-swatch" style="background:#A5896F;">
+                <span class="swatch-name">Mocha Mousse</span>
+                <span class="swatch-hex">#A5896F</span>
+              </div>
+              <div class="palette-swatch" style="background:#A0D4E0;">
+                <span class="swatch-name">Ethereal Blue</span>
+                <span class="swatch-hex">#A0D4E0</span>
+              </div>
+              <div class="palette-swatch" style="background:#F2F0EA; color:#3d3530;">
+                <span class="swatch-name">Moonlit Grey</span>
+                <span class="swatch-hex">#F2F0EA</span>
+              </div>
+            </div>
+            <div class="type-preview">
+              <p class="type-inter">Inter — Headlines</p>
+              <p class="type-opensans">Open Sans — Body text that blends precision with empathy.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ======================== CONTACT ======================== -->
+      <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+        <div class="section-container">
+          <div class="section-header">
+            <span class="section-eyebrow">Get in Touch</span>
+            <h2 id="contact-heading" class="section-heading">Start Your Journey</h2>
+            <p class="section-subtext">Ready to build the digital entry point of your application? Reach out and let's begin.</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-info">
+              <div class="contact-detail">
+                <span class="contact-icon" aria-hidden="true">📞</span>
+                <div>
+                  <strong>Phone</strong>
+                  <a href="tel:+918933006408">+91 89330 06408</a>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-icon" aria-hidden="true">✉</span>
+                <div>
+                  <strong>Email</strong>
+                  <a href="mailto:decodelabs.tech@gmail.com">decodelabs.tech@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-icon" aria-hidden="true">🌐</span>
+                <div>
+                  <strong>Website</strong>
+                  <a href="https://www.decodelabs.tech" target="_blank" rel="noopener noreferrer">www.decodelabs.tech</a>
+                </div>
+              </div>
+              <div class="contact-detail">
+                <span class="contact-icon" aria-hidden="true">📍</span>
+                <div>
+                  <strong>Location</strong>
+                  <span>Greater Lucknow, India</span>
+                </div>
+              </div>
+            </div>
+
+            <form class="contact-form" id="contact-form" novalidate aria-label="Contact form">
+              <div class="form-group">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" autocomplete="name" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+                <span class="form-error" aria-live="polite"></span>
+              </div>
+              <button type="submit" class="btn btn-primary btn--full">Send Message</button>
+              <div class="form-success" id="form-success" role="alert" aria-live="polite" hidden>
+                ✓ Message sent! We'll be in touch soon.
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="site-footer" role="contentinfo">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo footer-logo" aria-label="DecodeLabs home">
+            <span class="logo-mark" aria-hidden="true">DL</span>
+            <span class="logo-text">DecodeLabs</span>
+          </a>
+          <p class="footer-tagline">Mastering Full Stack Development, one milestone at a time.</p>
+        </div>
+
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <h3 class="footer-nav-heading">Quick Links</h3>
+          <ul role="list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#roadmap">Roadmap</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+
+        <div class="footer-batch">
+          <h3 class="footer-nav-heading">Project Info</h3>
+          <p>Batch: 2026</p>
+          <p>Project 1: Responsive Frontend Interface</p>
+          <p>Powered by DecodeLabs</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> DecodeLabs. Built with HTML, CSS &amp; JavaScript.</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
